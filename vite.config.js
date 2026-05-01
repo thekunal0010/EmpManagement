@@ -4,6 +4,6 @@ import tailwindcss from '@tailwindcss/vite'
 
 // https://vite.dev/config/
 export default defineConfig({
-  base: '/Employee-Management-System-React-/',
+  base: '/EmpManagement/',
   plugins: [react(),tailwindcss()],
 })
